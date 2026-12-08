@@ -1,0 +1,6 @@
+{
+  "name": "EcoVision AI — Environmental Intelligence & EcoRewards",
+  "description": "Environmental intelligence platform combining satellite analysis, AQI dashboard, water monitoring, waste management, and Gemini AI insights with the EcoRewards gamification, quiz, wallet, coupon, QR certificate, leaderboard, and partner campaign suite.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
